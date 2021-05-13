@@ -5,3 +5,9 @@ command + option + C/V - копирует свойства объекта в д�
 shift + -> - подвинуть элемент на 10 (big nudge), если без шифта, то на 1 
 
 command + ]/[ - поменять layout уровень
+
+control + shift + O - букву в объект
+
+iconofy - плагин
+
+сontrol + shift + 3 - режим контуров
